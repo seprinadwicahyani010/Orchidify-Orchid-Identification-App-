@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/secondary_color"
+    android:layout_marginTop="@dimen/_minus60sdp"
+    android:animateLayoutChanges="true">
+
+    <!-- Optional: Decorative background circles -->
+    <View
+        android:layout_width="200dp"
+        android:layout_height="200dp"
+        android:layout_alignParentTop="true"
+        android:layout_alignParentEnd="true"
+        android:layout_marginTop="-50dp"
+        android:layout_marginEnd="-50dp"
+        android:background="@drawable/circle_background"
+        android:alpha="0.1"/>
+
+    <View
+        android:layout_width="150dp"
+        android:layout_height="150dp"
+        android:layout_alignParentBottom="true"
+        android:layout_alignParentStart="true"
+        android:layout_marginBottom="-30dp"
+        android:layout_marginStart="-30dp"
+        android:background="@drawable/circle_background"
+        android:alpha="0.1"/>
+
+    <!-- Card container for logo and content -->
+    <androidx.cardview.widget.CardView
+        android:id="@+id/logo_container"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerHorizontal="true"
+        android:layout_alignParentTop="true"
+        android:layout_marginTop="140dp"
+        app:cardCornerRadius="20dp"
+        app:cardElevation="8dp"
+        android:alpha="0.95"
+        app:cardBackgroundColor="@android:color/white">
+
+        <com.google.android.material.imageview.ShapeableImageView
+            android:id="@+id/splash_logo"
+            android:layout_width="200dp"
+            android:layout_height="200dp"
+            android:src="@drawable/orchidify__logo"
+            android:scaleType="centerCrop"
+            android:transitionName="logo_transition"
+            android:padding="16dp"
+            app:shapeAppearanceOverlay="@style/RoundedImageView"/>
+
+    </androidx.cardview.widget.CardView>
+
+    <!-- Loading animation container -->
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/logo_container"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="32dp"
+        android:orientation="vertical"
+        android:gravity="center">
+
+        <com.google.android.material.progressindicator.LinearProgressIndicator
+            android:id="@+id/splash_progress"
+            android:layout_width="240dp"
+            android:layout_height="wrap_content"
+            android:progress="0"
+            android:max="100"
+            app:trackCornerRadius="8dp"
+            app:trackThickness="8dp"
+            app:indicatorColor="@color/primary_color"
+            app:trackColor="@color/primary_color"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="@string/app_name"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            android:textColor="@color/primary_color"
+            android:fontFamily="@font/pulang"
+            android:elevation="4dp"
+            android:shadowColor="#40000000"
+            android:shadowDx="2"
+            android:shadowDy="2"
+            android:shadowRadius="4"/>
+
+        <TextView
+            android:id="@+id/loading_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="Loading..."
+            android:textSize="14sp"
+            android:textColor="@color/primary_color"
+            android:fontFamily="@font/pulang"/>
+
+    </LinearLayout>
+
+</RelativeLayout>

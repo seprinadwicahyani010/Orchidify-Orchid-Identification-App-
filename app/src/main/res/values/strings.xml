@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">Orchidify</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="gallery">Kamera</string>
+    <string name="analyze">Analisis</string>
+    <string name="empty_image_warning">Gambar Belum Dipilih</string>
+    <string name="preview_image">Preview Image</string>
+    <string name="select_image_hint">Pilih Gambar Untuk Di Analisis</string>
+    <string name="info_text">Pilih gambar anggrek dari galeri untuk mengklasifikasikan jenisnya.</string>
+    <string name="about">About</string>
+    <string name="gallery_button">Gallery</string>
+    <string name="capture_button">Take Photo</string>
+    <string name="flip_camera_button">flip camera</string>
+    <string name="error_loading_orchid">terjadi masalah saat memuat data</string>
+    <string name="orchid_image">Orchid Image</string>
+    <string name="scientific_name">Nama Ilmiah</string>
+    <string name="description">Deskripsi Anggrek</string>
+    <string name="characteristics">Habitat Anggrek</string>
+</resources>

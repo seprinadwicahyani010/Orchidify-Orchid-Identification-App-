@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".ui.AboutActivity">
+
+    <com.google.android.material.appbar.AppBarLayout
+        android:id="@+id/appBarLayout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <com.google.android.material.appbar.MaterialToolbar
+            android:id="@+id/topAppBar"
+            android:layout_width="match_parent"
+            android:layout_height="?attr/actionBarSize"
+            android:background="@color/primary_color"
+            app:navigationIcon="@drawable/ic_back"
+            app:navigationIconTint="@color/white"
+            app:title="Tentang Aplikasi"
+            app:titleTextColor="@color/white"
+            app:titleTextAppearance="@style/TextAppearance.App.TitleSmall"/>
+
+    </com.google.android.material.appbar.AppBarLayout>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/appBarLayout">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="@dimen/_16sdp">
+
+            <com.google.android.material.imageview.ShapeableImageView
+                android:id="@+id/splash_logo"
+                android:layout_width="150dp"
+                android:layout_height="150dp"
+                android:layout_gravity="center"
+                android:layout_centerInParent="true"
+                android:src="@drawable/orchidify__logo"
+                app:shapeAppearanceOverlay="@style/RoundedImageView"/>
+
+            <TextView
+                android:id="@+id/tv_app_name"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/_16sdp"
+                android:text="Orchidify"
+                android:textAlignment="center"
+                android:textColor="@color/primary_color"
+                android:textSize="@dimen/_16ssp"
+                android:textStyle="bold"
+                android:fontFamily="sans-serif-medium"/>
+
+            <TextView
+                android:id="@+id/tv_version"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/_4sdp"
+                android:text="Versi 1.0.0"
+                android:textAlignment="center"
+                android:textColor="@color/grey_600"
+                android:textSize="@dimen/_12ssp"/>
+
+            <TextView
+                android:id="@+id/tv_new_description"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/_8sdp"
+                android:text="Orchidify membantu Anda mengenali berbagai jenis anggrek dengan teknologi AI. Aplikasi ini mampu mengidentifikasi lima jenis utama: Bulbophyllum, Cymbidium, Dendrobium, Vanda, dan Phalaenopsis."
+                android:textAlignment="center"
+                android:textColor="@color/grey_600"
+                android:textSize="@dimen/_12ssp"
+                android:lineSpacingExtra="@dimen/_4sdp"/>
+
+            <TextView
+                android:id="@+id/tv_instructions_title"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/_24sdp"
+                android:text="Cara Penggunaan"
+                android:textColor="@color/primary_color"
+                android:textSize="@dimen/_14ssp"
+                android:textStyle="bold"
+                android:fontFamily="sans-serif-medium"/>
+
+            <TextView
+                android:id="@+id/tv_instructions"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/_8sdp"
+                android:text="1. Ketuk menu 'Deteksi' di aplikasi untuk memulai proses identifikasi bunga anggrek.\n\n2. Pilih gambar bunga anggrek dengan menekan tombol 'Kamera' untuk megambil foto atau memilih foto dari galeri perangkat Anda.
+                .\n\n3. Setelah gambar berhasil diunggah, tekan tombol 'Analisis' untuk memulai proses identifikasi.\n\n4. Dalam beberapa detik, aplikasi akan menampilkan genus anggrek yang terdeteksi, lengkap dengan informasi menarik tentang bunga tersebut."
+                android:textColor="@color/grey_600"
+                android:textSize="@dimen/_12ssp"
+                android:lineSpacingExtra="@dimen/_2sdp"/>
+
+            <TextView
+                android:id="@+id/tv_notes"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/_16sdp"
+                android:text="Catatan:\nPastikan gambar memiliki pencahayaan yang baik untuk hasil optimal."
+                android:textColor="@color/grey_600"
+                android:textSize="@dimen/_12ssp"
+                android:textStyle="italic"/>
+
+        </LinearLayout>
+    </ScrollView>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
